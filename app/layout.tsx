@@ -1,4 +1,9 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
+import RegisterSW from "./components/RegisterSW";
+
+export const viewport: Viewport = {
+  themeColor: "#052e16",
+};
 
 export const metadata: Metadata = {
   title: "Aula Marinas – Portugués profesional para hotelería",
@@ -45,6 +50,7 @@ export default function RootLayout({
           fontFamily: "'Plus Jakarta Sans', sans-serif",
         }}
       >
+        <RegisterSW />
         {children}
       </body>
     </html>
